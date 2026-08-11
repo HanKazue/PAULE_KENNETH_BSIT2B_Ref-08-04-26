@@ -1,0 +1,11 @@
+name = str ("kenneth")
+print (name)
+
+age = int ("18")
+print (age)
+
+pounds = float ("171")
+print (pounds)
+
+mode = True
+print (mode)
